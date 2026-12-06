@@ -32,7 +32,7 @@
     "@types/diff-match-patch": "^1.0.36",
     "@types/node": "^26.6.11",
     "diff-match-patch": "^1.0.5",
-    "electron": "^45.5.0",
+    "electron": "^45.6.1",
     "electron-builder": "^26.18.0",
     "electron-vite": "^6.0.0",
     "playwright-core": "^1.65.1",
